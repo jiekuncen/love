@@ -23,6 +23,11 @@ html, body, #app {
   justify-content: center;
 }
 
+/* 关键：hidden 属性要能盖过 .screen 的 display:flex */
+[hidden] {
+  display: none !important;
+}
+
 /* ---------- 标题界面 ---------- */
 #title-screen {
   background: linear-gradient(160deg, #2b2b4a 0%, #1a1a2e 55%, #3d2b4a 100%);
