@@ -1,0 +1,5776 @@
+{
+  "title": "拣爱 · 复刻版",
+  "start_chapter": "story1",
+  "chapters": [
+    {
+      "id": "story1",
+      "title": "爱情 · 游戏",
+      "start": "story1_0_0",
+      "nodes": {
+        "story1_0_0": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我是一个游戏开发者，今天参加了一个gamejam活动。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_1"
+        },
+        "story1_0_1": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "(注：GameJam是一个游戏开发活动，参加者自由组队，48小时内围绕指定的主题进行创作，从零开始完成一款游戏)",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_2"
+        },
+        "story1_0_2": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "传闻中gamejam现场可以偶遇女生一起组队，但偏偏我们组却是全男班。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_3"
+        },
+        "story1_0_3": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她的队友都纷纷离开了座位，留下她一个人在本子上写写画画。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_4"
+        },
+        "story1_0_4": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“嗨，我是XXX，能交个朋友吗？”",
+              "next": "story1_0_5"
+            },
+            {
+              "text": "“我们想好做什么游戏了，要听听我们的想法吗？”",
+              "next": "story1_0_5"
+            }
+          ]
+        },
+        "story1_0_5": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“恋爱游戏啊…我觉得挺适合的。这次的题目或许还有一个意思：‘一件事情总有你意想不到的另一面’。”",
+          "bg": "level1_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_6"
+        },
+        "story1_0_6": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "活动在一个周五的下午开始，大部分队伍都会把第一天夜晚用来进行整个游戏的构思和设计工作。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_7"
+        },
+        "story1_0_7": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而我们组的讨论进行得十分顺利。在方案基本定下来以后，我也放松紧绷的神经，开始环顾会场四周。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_8"
+        },
+        "story1_0_8": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "这时候，我留意到她的存在。她所在的小组就坐在我们隔壁。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_9"
+        },
+        "story1_0_9": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "他们组好像还在激烈的讨论。我听到他们其中一个队员说：“大家先休息10分钟，之后再回来继续讨论吧。”",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_10"
+        },
+        "story1_0_10": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "\"现在是个和她说话的好机会。\"我心想。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_11"
+        },
+        "story1_0_11": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我简单整理了一下仪表仪容，在脸上挤出一个自认为最好的表情。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_12"
+        },
+        "story1_0_12": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "鼓足勇气，走到她的身旁。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_13"
+        },
+        "story1_0_13": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "她仿佛面有难色。但依然礼貌地介绍了自己：“…嗨，我叫OOO。”",
+          "bg": "level1_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_14"
+        },
+        "story1_0_14": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "她仿佛面有难色，但还是安静地听我讲解完了游戏的点子。“嗯…我觉得挺有趣的”她有气无力地回答道。",
+          "bg": "level1_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_15"
+        },
+        "story1_0_15": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“是啊，我觉得图中男女相互纠缠，可以做一个和恋爱相关的游戏。”",
+          "bg": "level1_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_16"
+        },
+        "story1_0_16": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“这次GameJam的题目不错，很有趣。”",
+          "bg": "level1_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_17"
+        },
+        "story1_0_17": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我也是这么想的，如果把这层意思放进恋爱游戏里或许会很有趣吧。”",
+          "bg": "level1_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_18"
+        },
+        "story1_0_18": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“对了，我们还可以…”",
+          "bg": "level1_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_19"
+        },
+        "story1_0_19": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "不知不觉，我们聊了很久。可惜的是她的队友最后还是没有采用她的建议。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_0_20"
+        },
+        "story1_0_20": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而这也是她后来告诉我的。",
+          "bg": "level1_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_1_21"
+        },
+        "story1_1_21": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "GameJam活动结束后，我通过活动的微信群找到了她。",
+          "bg": "Level2_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_1_22"
+        },
+        "story1_1_22": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "开始大家都有些拘谨，但很快我们就成为了相互倾诉生活琐事的\"笔友\"。",
+          "bg": "Level2_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_1_23"
+        },
+        "story1_1_23": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "朋友都说我虽然在GameJam上没获奖，但却是所有人中唯一中了大奖的。",
+          "bg": "Level2_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_1_24"
+        },
+        "story1_1_24": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我没法反驳，因为我真的太幸运了。",
+          "bg": "Level2_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_1_25"
+        },
+        "story1_1_25": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "两周后的一天，我们在微信上聊着。",
+          "bg": "Level2_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_1_26"
+        },
+        "story1_1_26": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而我一直想找机会把她约出来一起看个电影，吃个饭。",
+          "bg": "Level2_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_2_27"
+        },
+        "story1_2_27": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "电影票也已经买好了。该找找电影院附近有什么好的饭店了。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_2_28"
+        },
+        "story1_2_28": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "有备无患，我得多找几家备选才行。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_2_29"
+        },
+        "story1_2_29": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "(<小游戏>:点击移动中的好店铺，把店铺收集进收藏夹。注意不要错手点击黑店。为了约会多作准备吧!)",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_2_30"
+        },
+        "story1_2_30": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "开始游戏",
+              "next": "story1_2_31"
+            },
+            {
+              "text": "我还是再多找找吧。(重玩)",
+              "next": "story1_2_31"
+            },
+            {
+              "text": "找这么多就够了吧。",
+              "next": "story1_2_31"
+            }
+          ]
+        },
+        "story1_2_31": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "对了，上次做的美食攻略刚好能派上用场了！",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_2_32"
+        },
+        "story1_2_32": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "还是重新准备一下吧(进入小游戏)",
+              "next": "story1_3_33"
+            },
+            {
+              "text": "就用上次的完美攻略吧！(跳过小游戏)",
+              "next": "story1_3_33"
+            }
+          ]
+        },
+        "story1_3_33": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "终于到了和她见面的日子。",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_34"
+        },
+        "story1_3_34": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "第一次和她看电影，不免有些紧张。",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_35"
+        },
+        "story1_3_35": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但我还是告诉自己要尽量把注意力放在电影上面。",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_36"
+        },
+        "story1_3_36": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“刚刚的电影还挺精彩的”",
+          "bg": "Level4_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_37"
+        },
+        "story1_3_37": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯，还不错...”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_38"
+        },
+        "story1_3_38": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“太精彩了！虽然和原著有些出入，但是看得出导演为了拍出原著的味道很用心！”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_39"
+        },
+        "story1_3_39": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "电影放映完之后，我们在椅子上留到了最后。",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_40"
+        },
+        "story1_3_40": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我们接着去哪里？”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_41"
+        },
+        "story1_3_41": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“徐小凤”(川菜火锅)",
+              "next": "story1_3_42"
+            }
+          ]
+        },
+        "story1_3_42": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“这附近的话，我知道有家不错的店。”",
+          "bg": "Level4_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_43"
+        },
+        "story1_3_43": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“越滋味”(东南亚菜)",
+              "next": "story1_3_44"
+            },
+            {
+              "text": "“乜都德”(广东传统饮茶点心)",
+              "next": "story1_3_44"
+            },
+            {
+              "text": "“怨气寿司”(日料寿司)",
+              "next": "story1_3_44"
+            }
+          ]
+        },
+        "story1_3_44": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“等等，我现在查一下哪里有好吃的。”",
+          "bg": "Level4_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_45"
+        },
+        "story1_3_45": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“不枉我期待这电影这么久！”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_46"
+        },
+        "story1_3_46": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level4_Bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“越滋味”(东南亚菜)",
+              "next": "story1_3_47"
+            },
+            {
+              "text": "“乜都德”(广东传统饮茶点心)",
+              "next": "story1_3_47"
+            },
+            {
+              "text": "“怨气寿司”(日料寿司)",
+              "next": "story1_3_47"
+            },
+            {
+              "text": "“越滋味”(东南亚菜)",
+              "next": "story1_3_47"
+            },
+            {
+              "text": "“乜都德”(广东传统饮茶点心)",
+              "next": "story1_3_47"
+            },
+            {
+              "text": "“乜都德”(广东传统饮茶点心)",
+              "next": "story1_3_47"
+            }
+          ]
+        },
+        "story1_3_47": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“好吧...”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_48"
+        },
+        "story1_3_48": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯...我都行...”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_3_49"
+        },
+        "story1_3_49": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯嗯，好啊。其实我想吃麻辣火锅很久了。”",
+          "bg": "Level4_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_50"
+        },
+        "story1_4_50": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "月光在她的脸上勾画出一道银白色的轮廓。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_51"
+        },
+        "story1_4_51": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "看着她的脸，走在旁边的我内心有点不安分了起来。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_52"
+        },
+        "story1_4_52": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "两人的距离越走越近，就算不说出口，两人之间也早已经有了默契。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_53"
+        },
+        "story1_4_53": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我还需要开口说些什么吗？",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_54"
+        },
+        "story1_4_54": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "\"月色真美\"",
+              "next": "story1_4_55"
+            },
+            {
+              "text": "\"我喜欢你\"",
+              "next": "story1_4_55"
+            }
+          ]
+        },
+        "story1_4_55": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "这一刻，或许任何言语，都是多余。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_56"
+        },
+        "story1_4_56": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "\"我能牵着你的手吗？\"",
+              "next": "story1_4_57"
+            }
+          ]
+        },
+        "story1_4_57": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我们就这样开始了。",
+          "bg": "level3_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_4_58"
+        },
+        "story1_4_58": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "\"嗯...\"",
+          "bg": "level3_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_5_59"
+        },
+        "story1_5_59": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我们之间仿佛有聊不完的话题。",
+          "bg": "Level6_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_5_60"
+        },
+        "story1_5_60": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "只要找到能够挑起话题的东西，我们都绝对不会放过。",
+          "bg": "Level6_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_5_61"
+        },
+        "story1_5_61": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我们渴望了解对方，恨不得把镜头拉近，对焦到对方心里面去看对方心底在想什么。",
+          "bg": "Level6_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_5_62"
+        },
+        "story1_5_62": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level6_Bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "\"下次再聊吧，拜拜。\"",
+              "next": "story1_5_63"
+            }
+          ]
+        },
+        "story1_5_63": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "除了兴趣爱好，生活日常，我们还能交换彼此关于梦想，将来的想法，当对方的灵魂伴侣。",
+          "bg": "Level6_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_5_64"
+        },
+        "story1_5_64": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "\"嗯...拜拜...\"",
+          "bg": "Level6_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_6_65"
+        },
+        "story1_6_65": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "和刚认识她的时候一样，她还是很喜欢和我抱怨生活中遇到的烦心事。",
+          "bg": "level8_background",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_6_66"
+        },
+        "story1_6_66": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她明明很聪明，我想这些琐事应该难不倒她。",
+          "bg": "level8_background",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_6_67"
+        },
+        "story1_6_67": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "却不知为何好像总是因为这些琐事而烦心。",
+          "bg": "level8_background",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_6_68"
+        },
+        "story1_6_68": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "其实我知道，她很清楚这些问题该怎么处理。",
+          "bg": "level8_background",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_6_69"
+        },
+        "story1_6_69": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "我只需要当一个聆听者，陪在她的身边，那就足够了。",
+          "bg": "level8_background",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_70"
+        },
+        "story1_7_70": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "当距离越来越近，原本从远处看不清的瑕疵，也会越发明显。",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_71"
+        },
+        "story1_7_71": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "只要两个人生活在一起，就会有问题发生。",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_72"
+        },
+        "story1_7_72": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "这时候，要么是她迁就我，要么是我迁就她，难道不是吗？",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_73"
+        },
+        "story1_7_73": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "加班到深夜回来时，她正看着她最爱的韩剧。",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_74"
+        },
+        "story1_7_74": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "唉~还是都得我来收拾。",
+              "next": "story1_7_75"
+            },
+            {
+              "text": "好累~等她自己收拾吧。",
+              "next": "story1_7_75"
+            }
+          ]
+        },
+        "story1_7_75": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“你累了，快去休息吧。剩下我来收拾吧！”",
+          "bg": "level9_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_76"
+        },
+        "story1_7_76": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "四周散落着零食的包装和纸巾。",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_77"
+        },
+        "story1_7_77": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "比起单方面的迁就，两个人的相处更应该是相互的。",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_7_78"
+        },
+        "story1_7_78": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "相互依靠的两人总比单依赖一方的两人站得稳，不是吗？",
+          "bg": "level9_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_79"
+        },
+        "story1_8_79": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "时间飞快流逝，距离你我相识，已经过去三年。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_80"
+        },
+        "story1_8_80": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "不知不觉中，你就成为了我的第一倾诉对象。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_81"
+        },
+        "story1_8_81": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "在那之后，我们又开始聊微信。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_82"
+        },
+        "story1_8_82": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "当时你主动和我说话。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_83"
+        },
+        "story1_8_83": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "还记得我们是在GameJam上认识的。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_84"
+        },
+        "story1_8_84": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你和我去看我最喜欢的\"猫耳摩斯\"电影。然后又带我去吃我最喜欢的麻辣火锅。大概你有仔细看过我朋友圈吧？",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_85"
+        },
+        "story1_8_85": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "明明我都在朋友圈那样暗示你了，你还是没和我去看我喜欢的电影。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_86"
+        },
+        "story1_8_86": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "还记得我们的第一次牵手吗？",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_87"
+        },
+        "story1_8_87": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "其实，那样的月色，那样的气氛下，我想比起言语，静静地牵着我的手就足够了。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_88"
+        },
+        "story1_8_88": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "那天晚上月色很美。我到现在还记得你静静牵起我手时的感觉。我们就这样开始了。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_89"
+        },
+        "story1_8_89": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "和你在一起的日子大多都是甜蜜的，然而我们有时也会吵架。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_90"
+        },
+        "story1_8_90": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但庆幸我们能够相互谅解。一点点的争吵反而成为我们加深了解的机会。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_91"
+        },
+        "story1_8_91": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "吵架时的你是那么得理不饶人。而我也不愿意先让步，常常把一些鸡毛蒜皮的小事弄得一发不可收拾。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_92"
+        },
+        "story1_8_92": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "无论是谁迁就谁，只要是单方面的迁就，就不会有相互谅解的关系长久。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_93"
+        },
+        "story1_8_93": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但矛盾的是，有时候，我又会想你能够包容一下我的缺点。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_94"
+        },
+        "story1_8_94": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "好在我们知道怎样平衡彼此的关系，而不是一味依赖某一方。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_95"
+        },
+        "story1_8_95": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我突然的来信没有吓到你吧？",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_96"
+        },
+        "story1_8_96": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "希望你以后都能像现在一样爱惜我，余生请多指教。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_97"
+        },
+        "story1_8_97": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我没有想到你会把我们的故事做成游戏，还在我们相识的GameJam上向我求婚。为以后的相识周年纪念日多加一重意义。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_98"
+        },
+        "story1_8_98": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "这或许是我第一次这么毫无保留地向你透露心声。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_99"
+        },
+        "story1_8_99": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "也是应该是最后一次了。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_100"
+        },
+        "story1_8_100": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "这或许是我第一次这么毫无保留地向你透露心声。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_101"
+        },
+        "story1_8_101": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "很可惜我们最后还是没能一起走下去。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_102"
+        },
+        "story1_8_102": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但是我不后悔，因为我从我们的相处中学到了很多。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_103"
+        },
+        "story1_8_103": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "祝君安好。再见。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_104"
+        },
+        "story1_8_104": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "聊到游戏我们的意见是一拍即合。围绕那次gamejam主题，我们开始越聊越投契。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_105"
+        },
+        "story1_8_105": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "其实你向我搭讪的时候，我内心是拒绝的。大概是因为给我感觉很不自然吧。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_106"
+        },
+        "story1_8_106": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "还记得我们的第一次约会吗？",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_107"
+        },
+        "story1_8_107": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "知道你事前有好好为约会准备，我当时还是挺感动的。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_108"
+        },
+        "story1_8_108": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你懂得带我去看我最喜欢的\"猫耳摩斯\"电影。所以大概你是有看过我朋友圈吧？",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_109"
+        },
+        "story1_8_109": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "不过可能还看得不够仔细吧，不然不会连我最喜欢吃什么也不知道的。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_110"
+        },
+        "story1_8_110": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但起码带我去吃了我最喜欢的麻辣火锅，就原谅你吧。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_111"
+        },
+        "story1_8_111": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我想，你大概没有为这次约会准备过什么吧。我当时甚至觉得你没有尝试过了解我...",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_112"
+        },
+        "story1_8_112": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "在一起以后，我们有了更多的时间去了解彼此。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_113"
+        },
+        "story1_8_113": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我们谈论共同的兴趣爱好，生活中大小事情。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_114"
+        },
+        "story1_8_114": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我们还会谈到梦想，将来和更深层的想法。做彼此的灵魂伴侣。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_115"
+        },
+        "story1_8_115": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但是我们的话题往往只能停留于表面。其实，我一直希望能与你分享更深层的想法。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_116"
+        },
+        "story1_8_116": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "有时我会想你听我抱怨生活中的那些烦心事。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_117"
+        },
+        "story1_8_117": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而你总能够在我需要的时候，做一个安静的聆听者。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_118"
+        },
+        "story1_8_118": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "陪在我身边，静静听我讲那些生活中的琐碎事情。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_119"
+        },
+        "story1_8_119": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "或许我不该为那些事情而感到心烦，因为其实我都清楚怎么去处理这些事。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_120"
+        },
+        "story1_8_120": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但我还是希望你能够陪在我身边，静静听我说完我的感受。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_121"
+        },
+        "story1_8_121": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而不是像对待工作那样，只给我冷冰冰的意见。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_122"
+        },
+        "story1_8_122": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我知道我们都并不完美。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_123"
+        },
+        "story1_8_123": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "这或许是我第一次这么毫无保留地向你透露心声。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_124"
+        },
+        "story1_8_124": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "我只是希望你能够理解我的心情，多点关心我。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_8_125"
+        },
+        "story1_8_125": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "希望在我们的下一个三年里，我们能够更好地相处吧。相识周年纪念日快乐！",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story1_end"
+        },
+        "story1_end": {
+          "type": "ending",
+          "speaker": "",
+          "text": "希望在我们的下一个三年里，我们能够更好地相处吧。相识周年纪念日快乐！",
+          "ending_id": "story1_end"
+        }
+      }
+    },
+    {
+      "id": "story2",
+      "title": "爱情 · 距离",
+      "start": "story2_0_0",
+      "nodes": {
+        "story2_0_0": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你的名字叫林立，出生在一个南方小镇，是镇上唯一的电器维修店老板的儿子。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_1"
+        },
+        "story2_0_1": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "小时候，镇上大电视还不是十分普及。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_2"
+        },
+        "story2_0_2": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "家里没有大电视的孩子会聚在你家的电视机前，一起看动画片。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_3"
+        },
+        "story2_0_3": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“要过来一起看卡通片吗？”",
+          "bg": "2002_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_4"
+        },
+        "story2_0_4": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "真是个怪人，还是继续看卡通片吧",
+              "next": "story2_0_5"
+            }
+          ]
+        },
+        "story2_0_5": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "今天，你家门前来了一个新脸孔。从衣服就能分辨出，她是城里来的孩子。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_6"
+        },
+        "story2_0_6": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "大家围着电视机兴高采烈，而她却一个人坐在收音机旁边，听着电台播放的音乐。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_7"
+        },
+        "story2_0_7": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "后来，你得知这种音乐叫做古典音乐。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_8"
+        },
+        "story2_0_8": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“不了，这个好听。”",
+          "bg": "2002_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_9"
+        },
+        "story2_0_9": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "可是她一个人好像好寂寞...还是过去陪陪她吧？",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_10"
+        },
+        "story2_0_10": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我叫韩婷...”",
+          "bg": "2002_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_11"
+        },
+        "story2_0_11": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你叫什么名字？”",
+          "bg": "2002_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_12"
+        },
+        "story2_0_12": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一个人怪可怜的呢…",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_13"
+        },
+        "story2_0_13": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "算了算了，看卡通片要紧",
+              "next": "story2_0_14"
+            }
+          ]
+        },
+        "story2_0_14": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她的视线始终没有离开过那台收音机。",
+          "bg": "2002_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_0_15"
+        },
+        "story2_0_15": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我叫林立。”",
+          "bg": "2002_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_16"
+        },
+        "story2_1_16": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "后来，你得知韩婷的父母是新到镇上任教的老师。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_17"
+        },
+        "story2_1_17": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "很快，你和韩婷便成为了好朋友。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_18"
+        },
+        "story2_1_18": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你们升上了同一所小学。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_19"
+        },
+        "story2_1_19": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而前几天搬进你家隔壁院子的，就是韩婷一家。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_20"
+        },
+        "story2_1_20": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "每天一起上学、放学。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_21"
+        },
+        "story2_1_21": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "放学路上有一家生意红火的烤肠店，每天被学生们围得水泄不通。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_22"
+        },
+        "story2_1_22": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“谢谢你，谢谢...”",
+          "bg": "2004_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_23"
+        },
+        "story2_1_23": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“送给你的。”",
+          "bg": "2004_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_1_24"
+        },
+        "story2_1_24": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“你怎么走得那么慢？我先回家了啊”",
+              "next": "story2_1_25"
+            }
+          ]
+        },
+        "story2_1_25": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你们每天都会经过这家店，而韩婷却好像对烤肠并不感兴趣。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_26"
+        },
+        "story2_2_26": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "不久之后，韩婷的父母给她买了一架真正的钢琴。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_27"
+        },
+        "story2_2_27": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "自此之后，她几乎每天放学后就马上回家开始练琴。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_28"
+        },
+        "story2_2_28": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "甚至连周末都很少出来玩了。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_29"
+        },
+        "story2_2_29": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你每天都能听到隔壁院子传来的钢琴声。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_30"
+        },
+        "story2_2_30": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "渐渐地，你和她变得疏远了。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_31"
+        },
+        "story2_2_31": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "那琴声陪伴你度过了一整个夏天。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_32"
+        },
+        "story2_2_32": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "听着钢琴声，你有时会想起她说起钢琴时那兴奋的样子。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_33"
+        },
+        "story2_2_33": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "那时候，年幼的你还不懂怎样描述自己的心里的感情。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_34"
+        },
+        "story2_2_34": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "现在想来，那或许是类似于羡慕和憧憬的感情吧。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_35"
+        },
+        "story2_2_35": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一切发生得很突然。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_36"
+        },
+        "story2_2_36": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "从某一天开始，你再也听不见那熟悉的钢琴声了。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_37"
+        },
+        "story2_2_37": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "后来，你听说韩婷一家搬回了城里面。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_38"
+        },
+        "story2_2_38": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你和她也再都没有见过面了。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_39"
+        },
+        "story2_2_39": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "不久之后，韩婷的父母给她买了一架钢琴。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_40"
+        },
+        "story2_2_40": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "自此之后，她几乎每天放学后就马上回家开始练琴。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_41"
+        },
+        "story2_2_41": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "甚至连周末都很少出来玩了。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_2_42"
+        },
+        "story2_2_42": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "只是你家后院每天还会听到她练习钢琴的声音。",
+          "bg": "2004_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_43"
+        },
+        "story2_3_43": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "可能是因为看见韩婷有了她想做的事情，你也变得想要有自己想做的事情吧。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_44"
+        },
+        "story2_3_44": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "小学的最后一个暑假，韩婷突然把你叫到她的家里，说是节拍器坏了想让你看看。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_45"
+        },
+        "story2_3_45": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "特别是把已经坏掉的东西修好时，很有成就感。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_46"
+        },
+        "story2_3_46": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你渐渐发觉，或许摆弄这些机械、电器，也挺有意思的。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_47"
+        },
+        "story2_3_47": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "“家里就这些破烂最多，修坏了也不可惜。”父亲对你说。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_48"
+        },
+        "story2_3_48": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你开始在放学以后试着修理一些小东西。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_49"
+        },
+        "story2_3_49": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“马上就要升上初中了...”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_50"
+        },
+        "story2_3_50": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯，不过镇上就只有一家初中...”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_51"
+        },
+        "story2_3_51": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“就算到时不同班，也还有很多机会见面吧。”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_52"
+        },
+        "story2_3_52": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯...”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_53"
+        },
+        "story2_3_53": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“好像是什么东西卡住了...”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_54"
+        },
+        "story2_3_54": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“帮我拿把螺丝刀吧。”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_55"
+        },
+        "story2_3_55": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯...”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_56"
+        },
+        "story2_3_56": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“其实...”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_57"
+        },
+        "story2_3_57": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯？”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_58"
+        },
+        "story2_3_58": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“其实我想让父母将我送到市里面的音乐学校寄宿...”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_59"
+        },
+        "story2_3_59": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“你去吧，不要紧的。”",
+              "next": "story2_3_60"
+            }
+          ]
+        },
+        "story2_3_60": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“修好了...”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_61"
+        },
+        "story2_3_61": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你真的很喜欢弹钢琴吧...”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_62"
+        },
+        "story2_3_62": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我还没看过你弹琴呢，给我弹一首吧...”",
+          "bg": "2005_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_63"
+        },
+        "story2_3_63": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯…”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_64"
+        },
+        "story2_3_64": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我们一起弹吧，我教你。”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_65"
+        },
+        "story2_3_65": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一段时间后，韩婷和她的父母离开了小镇。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_3_66"
+        },
+        "story2_3_66": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你和她也再都没有见过面了。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_67"
+        },
+        "story2_4_67": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这是我经常弹的曲子，或许你已经记住旋律了吧？”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_68"
+        },
+        "story2_4_68": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "最后一个音符静下来的同时，她在你的脸上轻轻地亲了一口。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_69"
+        },
+        "story2_4_69": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“你负责弹这一个音，其他交给我吧。” (在适当时机按下鼠标左键)",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_70"
+        },
+        "story2_4_70": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“开个头吧。” (按下鼠标左键开始弹奏)",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_71"
+        },
+        "story2_4_71": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“慢慢来，不用急。我们再试一次。”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_72"
+        },
+        "story2_4_72": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“是不是忘记旋律了？先听我弹一次吧。”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_73"
+        },
+        "story2_4_73": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“记住了吗？我们再试一次吧。”",
+          "bg": "2005_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_74"
+        },
+        "story2_4_74": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你没有来得及做任何反应。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_4_75"
+        },
+        "story2_4_75": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "无论是对她突如其来的举动，还是对你们即将迎来的分别。",
+          "bg": "2005_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_76"
+        },
+        "story2_5_76": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你曾经认为，你和韩婷会上同一所初中，同一所高中，会一直在一起。",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_77"
+        },
+        "story2_5_77": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“下次什么时候回来镇里？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_78"
+        },
+        "story2_5_78": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“大概要到暑假的时候了...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_79"
+        },
+        "story2_5_79": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "现在想来，那是多么幼稚的想法。",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_80"
+        },
+        "story2_5_80": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“这次暑假回来镇里吗？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_81"
+        },
+        "story2_5_81": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“暑假要和父母回老家，回不来了...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_82"
+        },
+        "story2_5_82": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我爸计划要把电子厂搬到市里面了！”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_83"
+        },
+        "story2_5_83": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“太好了...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_84"
+        },
+        "story2_5_84": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“话说我们已经多久没见面了？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_85"
+        },
+        "story2_5_85": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我爸开了家小电子厂，帮镇上新来的家电厂生产电路板。”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_86"
+        },
+        "story2_5_86": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“那你以后是要当工程师吗？厉害呀！”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_87"
+        },
+        "story2_5_87": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我现在也跟着学习设计电路呢，还挺有趣的！”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_88"
+        },
+        "story2_5_88": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你也不错嘛，起码也是个音乐家。”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_89"
+        },
+        "story2_5_89": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“哼，什么叫起码...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_90"
+        },
+        "story2_5_90": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“你知道《三重门》吗？我们学校大家都在看这本小说...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_91"
+        },
+        "story2_5_91": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“没听说呢...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_92"
+        },
+        "story2_5_92": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“不知道我们高中的时候会是怎样的呢？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_93"
+        },
+        "story2_5_93": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“作者是个高中生，和我们一样只有十几岁。”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_94"
+        },
+        "story2_5_94": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“不知道呢...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_95"
+        },
+        "story2_5_95": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“韩寒新书《长安乱》已经出了！你有在读吗？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_96"
+        },
+        "story2_5_96": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯...还没有呢...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_97"
+        },
+        "story2_5_97": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_98"
+        },
+        "story2_5_98": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“学习好无聊啊...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_99"
+        },
+        "story2_5_99": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“为什么我一个未来钢琴家还要学物理啊...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_100"
+        },
+        "story2_5_100": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“就是，我堂堂未来工程师为什么要知道唐太宗叫什么名字...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_101"
+        },
+        "story2_5_101": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“在看托福呢...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_102"
+        },
+        "story2_5_102": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“最近在看什么书啊？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_103"
+        },
+        "story2_5_103": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“托福是什么？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_104"
+        },
+        "story2_5_104": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“是英语书...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_105"
+        },
+        "story2_5_105": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“没有呢...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_106"
+        },
+        "story2_5_106": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你有听过电台节目《一些事一些情》吗？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_107"
+        },
+        "story2_5_107": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“很有意思的。两个节目主持人特别逗。有空听一下吧，保证能让你笑出声。”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_108"
+        },
+        "story2_5_108": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“真那么好笑吗？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_109"
+        },
+        "story2_5_109": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“真的，不好笑回来找我。”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_110"
+        },
+        "story2_5_110": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“好，不好笑要你负责!”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_111"
+        },
+        "story2_5_111": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“最近弹琴状态不好，感觉不到进步。”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_112"
+        },
+        "story2_5_112": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“想放弃了啦？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_113"
+        },
+        "story2_5_113": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“怎么可能！？我是那么容易放弃的人吗？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_114"
+        },
+        "story2_5_114": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“就是嘛，继续加油！”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_115"
+        },
+        "story2_5_115": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯嗯！”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_116"
+        },
+        "story2_5_116": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“家里前几天买了台新电脑。”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_117"
+        },
+        "story2_5_117": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我知道，是为了现在男生都在玩的魔兽3对吧？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_118"
+        },
+        "story2_5_118": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“哎哟，还知道挺多的嘛。不过不是的，我爸让我试试单片机编程呢。”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_119"
+        },
+        "story2_5_119": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“程序员嘛？那以后做游戏给我玩吧。”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_120"
+        },
+        "story2_5_120": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“不是那种程序员喇...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_121"
+        },
+        "story2_5_121": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“不是那种是哪种？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_122"
+        },
+        "story2_5_122": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“你电话有贪吃蛇吗？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_123"
+        },
+        "story2_5_123": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“最多也就两千多，你呢？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_124"
+        },
+        "story2_5_124": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“有啊，你玩到多少分？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_125"
+        },
+        "story2_5_125": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我也差不多，我这有个人说他玩到两万多分...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_126"
+        },
+        "story2_5_126": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“吹牛的吧...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_127"
+        },
+        "story2_5_127": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“n ss!w !”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_128"
+        },
+        "story2_5_128": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_129"
+        },
+        "story2_5_129": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你倒过来看一下？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_130"
+        },
+        "story2_5_130": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“无聊那你笑什么？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_131"
+        },
+        "story2_5_131": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“笑你无聊啊！”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_132"
+        },
+        "story2_5_132": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“你听过周杰伦的歌吗？”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_133"
+        },
+        "story2_5_133": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“没有耶，好听吗？”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_134"
+        },
+        "story2_5_134": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“超级好听！和其他人的歌都不一样。很特别。”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_135"
+        },
+        "story2_5_135": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“哦？我找来听听看！”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_136"
+        },
+        "story2_5_136": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“快听，然后告诉我你最喜欢哪首歌。”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_137"
+        },
+        "story2_5_137": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嘻...无聊！”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_138"
+        },
+        "story2_5_138": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“不说了，我还有事...”",
+              "next": "story2_5_139"
+            }
+          ]
+        },
+        "story2_5_139": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "事实上，你所在的小镇距离她所在的城市相隔并不远。",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_140"
+        },
+        "story2_5_140": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "然而对于那个年纪的你们来说，那样的距离已经足够将你们完全分隔开。",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_141"
+        },
+        "story2_5_141": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "升上初中以后，你和韩婷都从父母手上拿到了属于自己的手提电话。",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_142"
+        },
+        "story2_5_142": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你只能靠着它和韩婷保持着联系...",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_143"
+        },
+        "story2_5_143": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“哈哈哈，就是就是...”",
+          "bg": "2006_bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_144"
+        },
+        "story2_5_144": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“...”",
+          "bg": "2006_bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_145"
+        },
+        "story2_5_145": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "忘了是从哪一次对话开始，你们的话题开始变少...",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_146"
+        },
+        "story2_5_146": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "忘了是从什么时候开始，你们不再约定下一次什么时候见面...",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_147"
+        },
+        "story2_5_147": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你们或许并没有离得很远...",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_5_148"
+        },
+        "story2_5_148": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但已经离得越来越远了...",
+          "bg": "2006_bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_149"
+        },
+        "story2_6_149": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "高二的暑假，你的家人决定把工厂的办公室移到市里面。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_150"
+        },
+        "story2_6_150": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "顺理成章地，你也将随着家人搬到市里面。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_151"
+        },
+        "story2_6_151": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但这五年来，你和韩婷却没有见过一面。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_152"
+        },
+        "story2_6_152": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "三个小时的车程，绝对不是什么遥不可及的距离。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_153"
+        },
+        "story2_6_153": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "从小镇驾车到市里面，需要三个小时。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_154"
+        },
+        "story2_6_154": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "五年过去了，你和韩婷之间的距离，终于要变近些了。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_155"
+        },
+        "story2_6_155": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "到底，是因为什么呢？",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_156"
+        },
+        "story2_6_156": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "认真想想，韩婷和你之间到底算是什么关系呢？",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_157"
+        },
+        "story2_6_157": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "“林立，准备一下，我们快到了。”",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_158"
+        },
+        "story2_6_158": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "马上高三了，就别打扰她了",
+              "next": "story2_6_159"
+            }
+          ]
+        },
+        "story2_6_159": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "对了，市里面有个很有名气的游乐场呢。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_160"
+        },
+        "story2_6_160": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "约她去游乐场玩一天好了。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_161"
+        },
+        "story2_6_161": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "父亲的声音打断了你的胡思乱想。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_162"
+        },
+        "story2_6_162": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "不知不觉，车窗外的建筑已经多了起来。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_163"
+        },
+        "story2_6_163": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "升上高三以后，你试过几次联系韩婷，但都没有回应...",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_164"
+        },
+        "story2_6_164": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你后来得知，韩婷已经出国留学了...",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_165"
+        },
+        "story2_6_165": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你和韩婷也从此失去了联系...",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_166"
+        },
+        "story2_6_166": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你到达了韩婷所在的城市。",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_6_167"
+        },
+        "story2_6_167": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "是不是应该马上约她出来见个面呢？",
+          "bg": "Level7_Car",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_168"
+        },
+        "story2_7_168": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "到这里好几天了，你发现这个城市大得离谱。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_169"
+        },
+        "story2_7_169": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "明明从小镇驾车来这个城市也只需要三小时。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_170"
+        },
+        "story2_7_170": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "因为这样那样的事情，你们把去游乐园的日子定在了暑假的最后几天。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_171"
+        },
+        "story2_7_171": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但从你居住的地方到韩婷居住的地方竟然需要近两小时。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_172"
+        },
+        "story2_7_172": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "发信息的时候，总能找到话题的你，实际见面却不知道应该说什么。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_173"
+        },
+        "story2_7_173": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "气氛沉闷而尴尬。你们并排走在园区里面，之间总隔着一个人的距离。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_174"
+        },
+        "story2_7_174": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "毕竟距离上一次见面，已经有五年了。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_175"
+        },
+        "story2_7_175": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "突然见面，不知道应该说什么，也不知道应该怎样处理彼此的关系。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_176"
+        },
+        "story2_7_176": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你清楚那是韩婷的梦想，所以说不出“不让她走”。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_177"
+        },
+        "story2_7_177": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "大概她也是一样的吧？",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_178"
+        },
+        "story2_7_178": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "想着这些乱七八糟的东西，不知不觉天色已经暗了下来。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_179"
+        },
+        "story2_7_179": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "再过不久，你们就要回去了。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_180"
+        },
+        "story2_7_180": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“回去之前坐一次摩天轮吧？”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_181"
+        },
+        "story2_7_181": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯…”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_182"
+        },
+        "story2_7_182": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“其实…”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_183"
+        },
+        "story2_7_183": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“其实这次我本来打算瞒着你离开的...”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_184"
+        },
+        "story2_7_184": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我要去国外的音乐学院，过几天就要走了...”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_185"
+        },
+        "story2_7_185": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "在这个狭小的箱子里面，她的声音显得格外清晰。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_186"
+        },
+        "story2_7_186": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“去吧，我知道那是你的梦想。”",
+              "next": "story2_7_187"
+            }
+          ]
+        },
+        "story2_7_187": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "韩婷微微张了一下口，好像想说点什么。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_188"
+        },
+        "story2_7_188": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但是终究没有说出口。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_189"
+        },
+        "story2_7_189": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你也不知道可以说什么。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_190"
+        },
+        "story2_7_190": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "沉默片刻以后，她的眼角已经流出了泪水。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_191"
+        },
+        "story2_7_191": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但是脸上却泛起了微笑。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_192"
+        },
+        "story2_7_192": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“谢谢...谢谢你...”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_193"
+        },
+        "story2_7_193": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你终究没能说出任何话...",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_194"
+        },
+        "story2_7_194": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "就这样，你和韩婷最后的时间就在沉默中结束了...",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_195"
+        },
+        "story2_7_195": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "只能轻轻地把手放在她的手上。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_196"
+        },
+        "story2_7_196": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "而她也没有缩手。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_197"
+        },
+        "story2_7_197": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "几天后韩婷登上了飞往异国的航班。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_198"
+        },
+        "story2_7_198": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "从此你也再没有与她见面了。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_199"
+        },
+        "story2_7_199": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "几天后韩婷登上了飞往异国的航班。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_200"
+        },
+        "story2_7_200": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "从此你也再没有与她见面了。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_201"
+        },
+        "story2_7_201": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "几天后韩婷登上了飞往异国的航班。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_202"
+        },
+        "story2_7_202": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你们相视而笑，相视而泣。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_203"
+        },
+        "story2_7_203": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "安静地度过这最后的时间。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_204"
+        },
+        "story2_7_204": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“去吧...我知道那是你的梦想...”",
+          "bg": "Level8_1_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_7_205"
+        },
+        "story2_7_205": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "就那样，你们沉默地度过了这点时间。",
+          "bg": "Level8_1_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_206"
+        },
+        "story2_8_206": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "和之前一样的是，你和韩婷仍然通过网络和电话保持着联系。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_207"
+        },
+        "story2_8_207": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "只是这次，隔开你们的，除了距离，还多了时间。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_208"
+        },
+        "story2_8_208": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“我还有事，先挂了吧”",
+              "next": "story2_8_209"
+            }
+          ]
+        },
+        "story2_8_209": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "通电话时，彼此陷入沉默的情况越来越多...",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_210"
+        },
+        "story2_8_210": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "慢慢地，你们联系得越来越少。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_211"
+        },
+        "story2_8_211": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我们有一门课叫《数字电子技术基础》，你听起来觉得好玩吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_212"
+        },
+        "story2_8_212": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“微电子学这专业好玩吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_213"
+        },
+        "story2_8_213": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我听到数字两个字就觉得不好玩...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_214"
+        },
+        "story2_8_214": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“是不怎么好玩...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_215"
+        },
+        "story2_8_215": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯…虽然不是很懂…不过加油吧！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_216"
+        },
+        "story2_8_216": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“不过我最近想，如果以后能自己研发芯片的话，那就厉害了！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_217"
+        },
+        "story2_8_217": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“忙啊…马上就又要校内演出了…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_218"
+        },
+        "story2_8_218": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“最近很忙吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_219"
+        },
+        "story2_8_219": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“没事的，像你弹给我听时一样，正常发挥就好了…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_220"
+        },
+        "story2_8_220": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“哼...算让你圆回来了吧…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_221"
+        },
+        "story2_8_221": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_222"
+        },
+        "story2_8_222": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“慢着…我弹给你听那不是小学的事情吗…难道你以为我练了这么多年没有进步吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_223"
+        },
+        "story2_8_223": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你也知道有进步就行了。把你这么多年练习的成果拿出来还怕出问题吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_224"
+        },
+        "story2_8_224": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我发现我这边也有在听电台节目《一些事一些情》的。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_225"
+        },
+        "story2_8_225": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“那是当然，Friend遍布全球啊！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_226"
+        },
+        "story2_8_226": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我还加入了这边的粉丝群呢，人挺多的。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_227"
+        },
+        "story2_8_227": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“晚上十点了…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_228"
+        },
+        "story2_8_228": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你们那边现在几点？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_229"
+        },
+        "story2_8_229": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“韩寒上《时代周刊》了！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_230"
+        },
+        "story2_8_230": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯嗯，很厉害。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_231"
+        },
+        "story2_8_231": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“畅销作家，汽车场地赛和拉力赛双料冠军！太酷了！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_232"
+        },
+        "story2_8_232": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你介绍我看《三重门》以后，他每一本书我都有看哦！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_233"
+        },
+        "story2_8_233": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“其实…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_234"
+        },
+        "story2_8_234": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“原来是这样啊…我才知道…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_235"
+        },
+        "story2_8_235": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“还有听《一些事一些情》吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_236"
+        },
+        "story2_8_236": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“当然了。不过只能在网上听，不能在收音机听还是有些不习惯啊…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_237"
+        },
+        "story2_8_237": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我是无所谓了，反正在这边也不能用收音机听的。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_238"
+        },
+        "story2_8_238": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“下次我们一起听吧？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_239"
+        },
+        "story2_8_239": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“怎么一起听呀？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_240"
+        },
+        "story2_8_240": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“大家一二三一起按播放，这样？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_241"
+        },
+        "story2_8_241": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“哈哈，这样也行啊。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_242"
+        },
+        "story2_8_242": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你们那快九点了吧…今天不去练琴了吗？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_243"
+        },
+        "story2_8_243": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“今天是感恩节假期呀…大家都休息的...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_244"
+        },
+        "story2_8_244": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“啊…是这样啊…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_245"
+        },
+        "story2_8_245": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_246"
+        },
+        "story2_8_246": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“你那边很晚了，早点睡吧。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_247"
+        },
+        "story2_8_247": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_248"
+        },
+        "story2_8_248": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“朝鲜突然开炮打韩国了...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_249"
+        },
+        "story2_8_249": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“咦？我记得你从来都不关心时事的啊？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_250"
+        },
+        "story2_8_250": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“不是开玩笑的…他们还说要动用核武器呢…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_251"
+        },
+        "story2_8_251": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“真要发生也没有办法吧…比起担心不来的事情我还是担心一下我的成绩好了…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_252"
+        },
+        "story2_8_252": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“保研的事情？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_253"
+        },
+        "story2_8_253": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯，要想有机会保研做更加深入的研究就只有这年把成绩提上去了。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_254"
+        },
+        "story2_8_254": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯嗯，加油吧，未来工程师^_^”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_255"
+        },
+        "story2_8_255": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“网上看你那边示威闹得很凶，你没事吧？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_256"
+        },
+        "story2_8_256": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“又不是针对自己国家的人，呆在家里没事的，放心吧。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_257"
+        },
+        "story2_8_257": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“千万别去凑热闹啊。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_258"
+        },
+        "story2_8_258": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“哈哈，你跟我妈说的话一模一样呢。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_259"
+        },
+        "story2_8_259": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“哼，不理你了。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_260"
+        },
+        "story2_8_260": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“过了两年终于回归电台，可喜可贺！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_261"
+        },
+        "story2_8_261": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“《一些事一些情》又回到电台了！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_262"
+        },
+        "story2_8_262": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“支持他们到八十岁！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_263"
+        },
+        "story2_8_263": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“马上就是对外公演，还有我独奏的部分呢…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_264"
+        },
+        "story2_8_264": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“怕什么，你们学校差不多就你拿奖最多了吧…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_265"
+        },
+        "story2_8_265": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯！还差一点！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_266"
+        },
+        "story2_8_266": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“对！就差一点了！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_267"
+        },
+        "story2_8_267": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“自信些，过了这道关你就是职业的了！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_268"
+        },
+        "story2_8_268": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“早晨！今天要去见教授吧？”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_269"
+        },
+        "story2_8_269": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯嗯，希望留个好印象吧，毕竟要在他手下工作三年呢。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_270"
+        },
+        "story2_8_270": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“加油！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_271"
+        },
+        "story2_8_271": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“这边很晚了，我要睡了。”",
+              "next": "story2_8_272"
+            },
+            {
+              "text": "“我要出去了，先挂了吧。”",
+              "next": "story2_8_272"
+            }
+          ]
+        },
+        "story2_8_272": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "最终，你们还是没有走在一起。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_273"
+        },
+        "story2_8_273": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "在时间和空间的双重作用下...",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_274"
+        },
+        "story2_8_274": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你和韩婷的生活离得越来越远...",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_275"
+        },
+        "story2_8_275": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“除了《三重门》…韩寒之后的书我都没看…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_276"
+        },
+        "story2_8_276": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“支持到八十岁！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_277"
+        },
+        "story2_8_277": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“先挂了。”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_278"
+        },
+        "story2_8_278": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_279"
+        },
+        "story2_8_279": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "你和韩婷仍然保持着联系，只是一直维持在一个大家都舒服的频率上。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_280"
+        },
+        "story2_8_280": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "发信息时，等待回复的时间越来越长...",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_281"
+        },
+        "story2_8_281": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯，我会加油的！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_282"
+        },
+        "story2_8_282": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯嗯！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_283"
+        },
+        "story2_8_283": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_284"
+        },
+        "story2_8_284": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_285"
+        },
+        "story2_8_285": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_286"
+        },
+        "story2_8_286": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_287"
+        },
+        "story2_8_287": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_288"
+        },
+        "story2_8_288": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“…”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_289"
+        },
+        "story2_8_289": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯嗯！”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_290"
+        },
+        "story2_8_290": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“别生气嘛...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_291"
+        },
+        "story2_8_291": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“没生气喇...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_292"
+        },
+        "story2_8_292": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“要你也能一起加入就好了...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_293"
+        },
+        "story2_8_293": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_294"
+        },
+        "story2_8_294": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_295"
+        },
+        "story2_8_295": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“也只能这样了吧...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_296"
+        },
+        "story2_8_296": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“嗯...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_297"
+        },
+        "story2_8_297": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_298"
+        },
+        "story2_8_298": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level9_2008_Bg",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_299"
+        },
+        "story2_8_299": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "韩婷也在毕业后，选择留在国外继续发展。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_8_300"
+        },
+        "story2_8_300": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "从此你也再没有与她见面了。",
+          "bg": "Level9_2008_Bg",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_301"
+        },
+        "story2_9_301": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "四年过去了，你和韩婷都马上要面临毕业了。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_302"
+        },
+        "story2_9_302": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一直以来，",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_303"
+        },
+        "story2_9_303": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“我们别勉强下去了…”",
+              "next": "story2_9_304"
+            }
+          ]
+        },
+        "story2_9_304": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“就这样分开，难道你会舍得吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_305"
+        },
+        "story2_9_305": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“那个游乐场下年就要被清拆了，说是要建新的楼盘。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_306"
+        },
+        "story2_9_306": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_307"
+        },
+        "story2_9_307": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "有些事情，不说，但不代表不存在。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_308"
+        },
+        "story2_9_308": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "有些问题，不提，是因为无法解决。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_309"
+        },
+        "story2_9_309": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "那天的电话，和平时的都不一样。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_310"
+        },
+        "story2_9_310": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我想毕业后留在这边，参加这里的乐团。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_311"
+        },
+        "story2_9_311": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“可能以后都不回去了。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_312"
+        },
+        "story2_9_312": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“在那之前，还有机会和你再坐一次那个摩天轮吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_313"
+        },
+        "story2_9_313": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“小时候送给你的玩具钢琴，我还帮你留着呢。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_314"
+        },
+        "story2_9_314": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_315"
+        },
+        "story2_9_315": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“已经...不需要了吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_316"
+        },
+        "story2_9_316": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“那个电台节目，《一些事一些情》你还在听吧？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_317"
+        },
+        "story2_9_317": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“说好一起支持他们到八十岁，忘了吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_318"
+        },
+        "story2_9_318": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_319"
+        },
+        "story2_9_319": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“虽然我们不能经常见面。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_320"
+        },
+        "story2_9_320": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“但十多年来的陪伴真的要到此为止了吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_321"
+        },
+        "story2_9_321": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_322"
+        },
+        "story2_9_322": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“小时候你教我的曲子，其实我已经学会自己弹了。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_323"
+        },
+        "story2_9_323": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我已经没法给你惊喜了吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_324"
+        },
+        "story2_9_324": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_325"
+        },
+        "story2_9_325": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你的家人都在这里。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_326"
+        },
+        "story2_9_326": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你不会想他们吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_327"
+        },
+        "story2_9_327": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_328"
+        },
+        "story2_9_328": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“或许外国的月光真的特别圆。”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_329"
+        },
+        "story2_9_329": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“但这里才是你的根，不是吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_330"
+        },
+        "story2_9_330": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_331"
+        },
+        "story2_9_331": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“回来吧，回到我身边好吗？”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_332"
+        },
+        "story2_9_332": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我真的很想留下来，为我的梦想而努力...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_333"
+        },
+        "story2_9_333": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“但我也真的很不舍得你…很想回家...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_334"
+        },
+        "story2_9_334": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我想我还是狠不下这个心…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_335"
+        },
+        "story2_9_335": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“毕业之后...我会回去的...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_336"
+        },
+        "story2_9_336": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“虽然…”",
+              "next": "story2_9_337"
+            }
+          ]
+        },
+        "story2_9_337": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我们不要继续勉强彼此了…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_338"
+        },
+        "story2_9_338": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“虽然我很舍不得你…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_339"
+        },
+        "story2_9_339": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“你也…”",
+              "next": "story2_9_340"
+            }
+          ]
+        },
+        "story2_9_340": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“你也会舍不得我…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_341"
+        },
+        "story2_9_341": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“但是…”",
+              "next": "story2_9_342"
+            }
+          ]
+        },
+        "story2_9_342": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“但是现在我们勉强在一起…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_343"
+        },
+        "story2_9_343": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“现在…”",
+              "next": "story2_9_344"
+            }
+          ]
+        },
+        "story2_9_344": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“现在就让我们去追逐各自的梦想吧…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_345"
+        },
+        "story2_9_345": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“或许…”",
+              "next": "story2_9_346"
+            }
+          ]
+        },
+        "story2_9_346": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“或许有一天我们还会走在一起…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_347"
+        },
+        "story2_9_347": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“或许…”",
+              "next": "story2_9_348"
+            }
+          ]
+        },
+        "story2_9_348": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“或许不会…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_349"
+        },
+        "story2_9_349": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“希望…”",
+              "next": "story2_9_350"
+            }
+          ]
+        },
+        "story2_9_350": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“希望这是一个不会后悔的决定…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_351"
+        },
+        "story2_9_351": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“希望…”",
+              "next": "story2_9_352"
+            }
+          ]
+        },
+        "story2_9_352": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“希望我们能笑着说再见…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_353"
+        },
+        "story2_9_353": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“希望…”",
+              "next": "story2_9_354"
+            }
+          ]
+        },
+        "story2_9_354": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“希望我们还能笑着再见…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_355"
+        },
+        "story2_9_355": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“只会让大家心里面永远有一根拔不走的刺…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_356"
+        },
+        "story2_9_356": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "“我们别勉强下去了…”",
+              "next": "story2_9_357"
+            },
+            {
+              "text": "“分手吧…”",
+              "next": "story2_9_357"
+            }
+          ]
+        },
+        "story2_9_357": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我们分手吧...”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_358"
+        },
+        "story2_9_358": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我真的很舍不得你…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_359"
+        },
+        "story2_9_359": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“真的很不舍得…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_360"
+        },
+        "story2_9_360": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“谢谢你…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_361"
+        },
+        "story2_9_361": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“谢谢你的理解…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_362"
+        },
+        "story2_9_362": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“谢谢你替我做了这个艰难的决定…”",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_363"
+        },
+        "story2_9_363": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "那天晚上，隔着电话，你们哭着，笑着。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_364"
+        },
+        "story2_9_364": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "聊了很多，关于未来与梦想，关于努力与希望。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_9_365"
+        },
+        "story2_9_365": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "与对方道别，与青春道别。",
+          "bg": "Level10_BoyRoom_Bg1",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story2_end_ending1"
+        },
+        "story2_end_ending1": {
+          "type": "ending",
+          "speaker": "",
+          "text": "今天，你梦见了一个女生。\n小时候，在你还住在这个房子的时候，有一段时间，能够经常看见她。\n虽然没有和她说过几句话，但你总觉得她十分特别。\n你有时会想，如果当时鼓起勇气搭话，是不是故事也会变得不一样了呢？\n然而随着年岁的增长，这种想法和你对那女生的印象一起，越发模糊。\n一个曾经和你十分亲近的女生。\n有时候你会想，如果你们一直在一起，故事会怎样发展呢？\n也许，她并不特别。\n而随着时间的流逝，你已经越来越少想起她了。\n你总会觉得这个女生十分特别。\n有时你又会想，可能这不过是距离或是时间产生的美。\n可能只是今天收拾房子的时候，翻出了那台收音机，才想起这些可有可无的往事吧。\n该睡了，明天还得忙一整天呢。\n大概只是今天收拾房子的时候，翻出了那台玩具钢琴，才想起这些往事吧。\n大概只是今天收拾房子的时候，翻出了那台收音机，才想起这些往事吧。\n该睡了，明天还得忙一整天呢。\n今天，你梦见了一个女生。",
+          "ending_id": "story2_ending1",
+          "next": "story2_end_ending2"
+        },
+        "story2_end_ending2": {
+          "type": "ending",
+          "speaker": "",
+          "text": "韩婷成为了一名出色的钢琴家。\n从那以后，你和韩婷为各自的梦想努力。\n而你则进入了大学的研究室，开始和企业合作研发电子芯片。\n韩婷和你之间，相隔了一整个地球。\n有时，会在对方的朋友圈下点赞。\n但你相信，当你们再见的时候，都能带着笑脸。\n你们没有再见面。\n她的演奏让无数人感动，为之喝彩。\n研究室的任务是实现国家自研芯片的量产和市场应用。\n但你们还会在不同的时区，收听着相同的电台节目。\n你们的梦想也一一被实现。",
+          "ending_id": "story2_ending2",
+          "next": "story2_end_ending3"
+        },
+        "story2_end_ending3": {
+          "type": "ending",
+          "speaker": "",
+          "text": "几个月之后，韩婷信守承诺回到了你的身边。\n而你也进入了父亲的电子厂开始工作。\n韩婷在一家音乐教育机构当起了钢琴老师，一切看起来都还不错。\n只是，你再没有从她的眼中，看见小时候说起钢琴时那种闪闪发亮的眼神了...\n虽然没有忘记做自研芯片的梦想，但是实现起来却困难重重。\n你很努力地修补...\n有些东西，是不能修好的...\n只可惜，和电器不一样...",
+          "ending_id": "story2_ending3"
+        }
+      }
+    },
+    {
+      "id": "story3",
+      "title": "爱情 · 平凡",
+      "start": "story3_0_0",
+      "nodes": {
+        "story3_0_0": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“我回来了。”",
+          "bg": "客厅背景（早）",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_1"
+        },
+        "story3_0_1": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“今天回得真晚呀。你先去洗澡吧，我去把菜热一下。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_2"
+        },
+        "story3_0_2": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我和老公已经结婚3年了。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_3"
+        },
+        "story3_0_3": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“婚姻的新鲜感早已被平淡的日子冲刷干净。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_4"
+        },
+        "story3_0_4": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“生活的大部分时间都被各自的事业所占去，我们有时连一起吃晚饭的时间都没有。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_5"
+        },
+        "story3_0_5": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“嗯。”",
+          "bg": "客厅背景（早）",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_6"
+        },
+        "story3_0_6": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一边玩着手机，她一边想到。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_7"
+        },
+        "story3_0_7": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她老公的电话响了...",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_8"
+        },
+        "story3_0_8": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“棉花棒放在哪里了啊？”",
+          "bg": "客厅背景（早）",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_9"
+        },
+        "story3_0_9": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我...我给你拿。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_0_10"
+        },
+        "story3_0_10": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "当面询问",
+              "next": "story3_0_11"
+            },
+            {
+              "text": "默不作声",
+              "next": "story3_0_11"
+            }
+          ]
+        },
+        "story3_0_11": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“是...是客户喇...”",
+          "bg": "客厅背景（早）",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_12"
+        },
+        "story3_1_12": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“脏衣服又到处乱放！真是的！”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_13"
+        },
+        "story3_1_13": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“结婚的时候好像我比现在要瘦一些吧…”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_14"
+        },
+        "story3_1_14": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“肚腩又在我们床上睡觉了，赶都赶不跑…”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_15"
+        },
+        "story3_1_15": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“啊，好可爱…”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_16"
+        },
+        "story3_1_16": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我现在不想去洗手间…”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_17"
+        },
+        "story3_1_17": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“刚结婚时买的一套口红。”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_18"
+        },
+        "story3_1_18": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“其中我最喜欢的那支，去度蜜月时弄丢了...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_19"
+        },
+        "story3_1_19": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "上锁了...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_20"
+        },
+        "story3_1_20": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "盒子里面什么都没有...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_21"
+        },
+        "story3_1_21": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“至于隔壁那位就不要提了…现在肥了不止一圈...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_22"
+        },
+        "story3_1_22": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "没有什么特别的了...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_23"
+        },
+        "story3_1_23": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "抽屉里有个奇怪的盒子...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_24"
+        },
+        "story3_1_24": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她下意识地摸了一下自己的肚子。",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_25"
+        },
+        "story3_1_25": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“袋里装着一条名牌裙子...我记得我没买过这个...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_26"
+        },
+        "story3_1_26": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“一个废纸篓，里面大概没什么有用东西...吧...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_27"
+        },
+        "story3_1_27": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“一个废纸篓，就算里面有有用的东西我也不想去翻...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_28"
+        },
+        "story3_1_28": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“好吧...还是找找看有什么吧...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_29"
+        },
+        "story3_1_29": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这张纸上画的是什么...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_30"
+        },
+        "story3_1_30": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这样就好了...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_31"
+        },
+        "story3_1_31": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“584...是什么意思呢？”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_32"
+        },
+        "story3_1_32": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“导电银漆笔...买这种东西干什么?”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_33"
+        },
+        "story3_1_33": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这...像是我家的平面图啊...”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_34"
+        },
+        "story3_1_34": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一堆脏衣服...散发着一阵汗臭味...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_35"
+        },
+        "story3_1_35": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一条形状奇怪的钥匙...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_36"
+        },
+        "story3_1_36": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一叠晾晒好的衣服...还有阳光留下的一点温暖...",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_37"
+        },
+        "story3_1_37": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一条项链，吊坠里面好像刻着字，但是太小无法看清。",
+          "bg": "卧室背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_1_38"
+        },
+        "story3_1_38": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“贴在洗衣机旁边的卡片...314是什么意思呢？”",
+          "bg": "卧室背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_39"
+        },
+        "story3_2_39": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "在那之后又过去了几天，她并没有发现她老公有什么异样。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_40"
+        },
+        "story3_2_40": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她没有继续追问他那天看到信息的事情，也不知道应该怎么问。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_41"
+        },
+        "story3_2_41": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她没告诉他那天看到信息的事情。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_42"
+        },
+        "story3_2_42": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "但她总感觉他有事隐瞒。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_43"
+        },
+        "story3_2_43": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“Xfox,PayStation,Ninjigoku Switch。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_44"
+        },
+        "story3_2_44": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "周末这天，她老公在公司加班。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_45"
+        },
+        "story3_2_45": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她决定好好地翻查一下家里的东西，看能找出什么蛛丝马迹。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_46"
+        },
+        "story3_2_46": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“他平时不怎么爱花钱，但是在游戏上面花的钱是真不少。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_47"
+        },
+        "story3_2_47": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“不过也算是这个时代的‘良好嗜好’了吧。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_48"
+        },
+        "story3_2_48": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我十分喜欢的布艺沙发，现在已经被我家肚腩弄得破破烂烂了。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_49"
+        },
+        "story3_2_49": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“曾经因为怕猫咪会抓坏沙发而拒绝养猫，现在想来简直太傻了。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_50"
+        },
+        "story3_2_50": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“能有猫谁还在意沙发会不会烂呢？”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_51"
+        },
+        "story3_2_51": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“又没有铲屎了...”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_52"
+        },
+        "story3_2_52": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“带猫回来之前，他信誓旦旦说大家一起照顾。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_53"
+        },
+        "story3_2_53": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“结果都是我一个人在照顾！”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_54"
+        },
+        "story3_2_54": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“难得今天放假，晚上煮个饭吧。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_55"
+        },
+        "story3_2_55": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“蜜月旅行时的照片。说起来已经快有3年没有旅行了吧。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_56"
+        },
+        "story3_2_56": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“快递箱都快堆成山了，也不收拾一下。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_57"
+        },
+        "story3_2_57": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我觉得最近他比我买的东西还多呢，看一下吧…”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_58"
+        },
+        "story3_2_58": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "…",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_59"
+        },
+        "story3_2_59": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这是什么？一把钥匙？”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_60"
+        },
+        "story3_2_60": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“还有这些灯带和一堆乱七八糟的东西，果然有什么在瞒着我。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_61"
+        },
+        "story3_2_61": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“家里什么时候多了这样一个碟子...”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_62"
+        },
+        "story3_2_62": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“584...什么意思呢？”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_63"
+        },
+        "story3_2_63": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "他们平常很少有时间在家里煮饭。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_64"
+        },
+        "story3_2_64": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "冰箱里只放了一些水果和饮料。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_65"
+        },
+        "story3_2_65": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“他最近一有时间就在摆弄这个奇怪的盒子。”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_66"
+        },
+        "story3_2_66": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“又不像是个模型，这是什么呢？”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_67"
+        },
+        "story3_2_67": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "干净的猫砂盘",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_68"
+        },
+        "story3_2_68": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "没有什么特别的了...",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_69"
+        },
+        "story3_2_69": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“周年纪念日快乐...瞒着我的就是这件事呀...”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_70"
+        },
+        "story3_2_70": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "...",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_71"
+        },
+        "story3_2_71": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“还是趁老公还没回来把东西都恢复原样吧...”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_72"
+        },
+        "story3_2_72": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她一边这样想，一边清理猫砂盘。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_73"
+        },
+        "story3_2_73": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她轻轻叹了一口气。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_74"
+        },
+        "story3_2_74": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她看着一堆游戏机想到。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_75"
+        },
+        "story3_2_75": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她这样告诉自己。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_76"
+        },
+        "story3_2_76": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“584...是什么意思呢？”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_77"
+        },
+        "story3_2_77": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“导电银漆笔...买这种东西干什么?”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_78"
+        },
+        "story3_2_78": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这...像是我家的平面图啊...”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_79"
+        },
+        "story3_2_79": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一堆脏衣服...散发着一阵汗臭味...",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_80"
+        },
+        "story3_2_80": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一条形状奇怪的钥匙...",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_81"
+        },
+        "story3_2_81": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一叠晾晒好的衣服...还有阳光留下的一点温暖...",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_82"
+        },
+        "story3_2_82": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一条项链，吊坠里面好像刻着字，但是太小无法看清。",
+          "bg": "客厅背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_2_83"
+        },
+        "story3_2_83": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“贴在洗衣机旁边的卡片...314是什么意思呢？”",
+          "bg": "客厅背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_84"
+        },
+        "story3_3_84": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“顺手把这衣服洗了吧...”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_85"
+        },
+        "story3_3_85": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“浇下水吧...”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_86"
+        },
+        "story3_3_86": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“衣服都晒好了...收下来吧...”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_87"
+        },
+        "story3_3_87": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "衣服还没有洗好...",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_88"
+        },
+        "story3_3_88": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“今天还没洗衣服呢...”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_89"
+        },
+        "story3_3_89": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“咦?这贴在洗衣机旁边的是什么?”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_90"
+        },
+        "story3_3_90": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "...",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_91"
+        },
+        "story3_3_91": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她把贴在洗衣机旁边的卡片撕了下来。",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_92"
+        },
+        "story3_3_92": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“已经浇过水了...”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_93"
+        },
+        "story3_3_93": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“584...是什么意思呢？”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_94"
+        },
+        "story3_3_94": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“导电银漆笔...买这种东西干什么?”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_95"
+        },
+        "story3_3_95": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“这...像是我家的平面图啊...”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_96"
+        },
+        "story3_3_96": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一堆脏衣服...散发着一阵汗臭味...",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_97"
+        },
+        "story3_3_97": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一条形状奇怪的钥匙...",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_98"
+        },
+        "story3_3_98": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一叠晾晒好的衣服...还有阳光留下的一点温暖...",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_99"
+        },
+        "story3_3_99": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "一条项链，吊坠里面好像刻着字，但是太小无法看清。",
+          "bg": "阳台背景（早）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_3_100"
+        },
+        "story3_3_100": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“贴在洗衣机旁边的卡片...314是什么意思呢？”",
+          "bg": "阳台背景（早）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_7_101"
+        },
+        "story3_7_101": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "摇曳的烛光下，他们一起享用他提前做好的丰富晚餐。",
+          "bg": "烛光晚餐（没人没投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_7_102"
+        },
+        "story3_7_102": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我大概是世界上最幸福的人了吧。”",
+          "bg": "烛光晚餐（没人没投影）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_7_103"
+        },
+        "story3_7_103": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“如果我之前不知道这一切...那该多好呢...”她想。",
+          "bg": "烛光晚餐（没人没投影）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_7_104"
+        },
+        "story3_7_104": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她一边享用晚餐一边想。",
+          "bg": "烛光晚餐（没人没投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_105"
+        },
+        "story3_8_105": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "数日后",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_106"
+        },
+        "story3_8_106": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "摇曳的烛光下，他们一起享用他提前做好的丰富晚餐。",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_107"
+        },
+        "story3_8_107": {
+          "type": "choice",
+          "speaker": "",
+          "text": "",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": null,
+          "bgm": null,
+          "options": [
+            {
+              "text": "OOO",
+              "next": "story3_8_108"
+            },
+            {
+              "text": "韩婷",
+              "next": "story3_8_108"
+            },
+            {
+              "text": "其他名字(玩家自定义)",
+              "next": "story3_8_108"
+            }
+          ]
+        },
+        "story3_8_108": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "请选择“她”的名字，这不会影响剧情，但每位玩家只能选择一次。",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_109"
+        },
+        "story3_8_109": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我大概是世界上最幸福的人了吧。”",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_110"
+        },
+        "story3_8_110": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“谢谢你准备的这一切。”",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_111"
+        },
+        "story3_8_111": {
+          "type": "dialogue",
+          "speaker": "他",
+          "text": "“傻瓜，我们之间还需要说谢谢吗？我的好老婆。”",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": "level_boy_like_body",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_112"
+        },
+        "story3_8_112": {
+          "type": "dialogue",
+          "speaker": "她",
+          "text": "“我想你叫我的名字...”",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": "girl_facetoyou",
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_113"
+        },
+        "story3_8_113": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "在结婚周年纪念日的晚上，她因为他精心设计的惊喜，流下了感动的眼泪。",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_8_114"
+        },
+        "story3_8_114": {
+          "type": "dialogue",
+          "speaker": "",
+          "text": "她一边享用晚餐一边想。",
+          "bg": "烛光晚餐（有人有投影）",
+          "sprite": null,
+          "bgm": "01_Theme.mp3",
+          "next": "story3_end"
+        },
+        "story3_end": {
+          "type": "ending",
+          "speaker": "",
+          "text": "她一边享用晚餐一边想。",
+          "ending_id": "story3_end"
+        }
+      }
+    }
+  ],
+  "endings": {
+    "story1_end": {
+      "title": "结局 · 爱情游戏",
+      "desc": "希望在我们的下一个三年里，我们能够更好地相处吧。相识周年纪念日快乐！"
+    },
+    "story2_ending1": {
+      "title": "结局一 · 各自安好",
+      "desc": "今天，你梦见了一个女生。\n小时候，在你还住在这个房子的时候，有一段时间，能够经常看见她。\n虽然没有和她说过几句话，但你总觉得她十分特别。\n你有时会想，如果当时鼓起勇气搭话，是不是故事也会变得不一样了呢？\n然而随着年岁的增长，这种想法和你对那"
+    },
+    "story2_ending2": {
+      "title": "结局二 · 重逢",
+      "desc": "韩婷成为了一名出色的钢琴家。\n从那以后，你和韩婷为各自的梦想努力。\n而你则进入了大学的研究室，开始和企业合作研发电子芯片。\n韩婷和你之间，相隔了一整个地球。\n有时，会在对方的朋友圈下点赞。\n但你相信，当你们再见的时候，都能带着笑脸。\n你们没"
+    },
+    "story2_ending3": {
+      "title": "结局三 · 圆满",
+      "desc": "几个月之后，韩婷信守承诺回到了你的身边。\n而你也进入了父亲的电子厂开始工作。\n韩婷在一家音乐教育机构当起了钢琴老师，一切看起来都还不错。\n只是，你再没有从她的眼中，看见小时候说起钢琴时那种闪闪发亮的眼神了...\n虽然没有忘记做自研芯片的梦想"
+    },
+    "story3_end": {
+      "title": "结局 · 平凡",
+      "desc": "她一边享用晚餐一边想。"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>拣爱 · 复刻版</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 标题 / 章节选择 -->
+    <div id="title-screen" class="screen">
+      <h1 id="game-title">拣爱 · 复刻版</h1>
+      <p class="subtitle">一段关于选择的恋爱故事</p>
+      <div id="chapter-list" class="chapter-list"></div>
+      <button id="gallery-btn" class="btn ghost">结局图鉴</button>
+      <button id="start-btn" class="btn primary" hidden>开始游戏</button>
+    </div>
+
+    <!-- 游戏主界面 -->
+    <div id="game-screen" class="screen" hidden>
+      <div id="bg-layer" class="layer"></div>
+      <div id="sprite-layer" class="layer"></div>
+      <div id="dialogue-box">
+        <div id="speaker-name"></div>
+        <div id="dialogue-text"></div>
+        <div id="advance-hint">点击继续 ▸</div>
+      </div>
+      <div id="choice-box"></div>
+    </div>
+
+    <!-- 结局界面 -->
+    <div id="ending-screen" class="screen" hidden>
+      <h2 id="ending-title"></h2>
+      <p id="ending-desc"></p>
+      <button id="ending-back-btn" class="btn primary">回到标题</button>
+    </div>
+
+    <!-- 结局图鉴 -->
+    <div id="gallery-screen" class="screen" hidden>
+      <h2>结局图鉴</h2>
+      <div id="gallery-list" class="gallery-list"></div>
+      <button id="gallery-back-btn" class="btn primary">返回标题</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
