@@ -16,9 +16,14 @@ function saveAchieved() {
 }
 
 // ---------- 资源路径解析 ----------
+const ASSET_EXT = { bg: ".png", sprites: ".png", bgm: ".mp3" };
+
 function assetUrl(kind, name) {
   if (!name) return null;
-  return `assets/${kind}/${name}`;
+  const ext = ASSET_EXT[kind] || "";
+  // 已带扩展名就不再重复追加（bgm 可能已经写了 .mp3）
+  const full = (ext && name.endsWith(ext)) ? name : name + ext;
+  return `assets/${kind}/${full}`;
 }
 
 // ---------- 界面切换 ----------
