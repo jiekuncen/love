@@ -1,0 +1,2 @@
+# BGM 放这里（mp3），文件名与 story.json 节点的 bgm 字段对应。
+# 可直接把 ChoiceLove-OST/mp3 里的文件复制到这里使用。

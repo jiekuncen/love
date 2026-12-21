@@ -1,0 +1,1 @@
+# 背景图放这里（jpg/png），文件名与 story.json 节点的 bg 字段对应
